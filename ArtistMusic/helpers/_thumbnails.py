@@ -29,7 +29,7 @@ from ArtistMusic import config
 from ArtistMusic.helpers import Track
 
 SIZE = (1280, 720)
-BRAND_TEXT = "𝙉𝙚𝙭𝙩𝙪𝙣𝙚 𝙈𝙪𝙨𝙞𝙘"
+BRAND_TEXT = "Maxx"
 WATERMARK_CORNER = "top-right"   # top-left | top-right | bottom-left | bottom-right
 WHITE = (255, 255, 255, 255)
 SOFT_WHITE = (255, 255, 255, 190)
